@@ -1,0 +1,18 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"ClusterRoleBinding","metadata":{"annotations":{},"creationTimestamp":"2025-07-24T12:30:26Z","name":"monitoring","resourceVersion":"10640617","uid":"c0a50e1f-43ad-4db7-af42-aed60d6bc2b8"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"ClusterRole","name":"cluster-admin"},"subjects":[{"kind":"ServiceAccount","name":"monitoring-sa","namespace":"default"}]}
+  creationTimestamp: "2025-07-24T13:50:46Z"
+  name: monitoring
+  resourceVersion: "10670041"
+  uid: 3cfcad7f-2141-465a-b365-243194cdb317
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+- kind: ServiceAccount
+  name: monitoring-sa
+  namespace: default

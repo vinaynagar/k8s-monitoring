@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  creationTimestamp: "2025-07-24T12:30:35Z"
+  name: monitoring-sa
+  namespace: default
+  resourceVersion: "10640661"
+  uid: 1f97b9cd-c509-4a68-bda1-bbaa786c5ffd
